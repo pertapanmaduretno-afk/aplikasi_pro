@@ -1,0 +1,18 @@
+# RAW Print Sender Dependencies
+
+# Core dependencies
+Pillow>=8.0.0
+numpy>=1.20.0
+
+# Windows API dependencies (for production on Windows)
+pywin32>=227; sys_platform == "win32"
+WMI>=1.5.1; sys_platform == "win32"
+
+# Development and testing dependencies
+pytest>=6.0.0
+pytest-cov>=2.10.0
+mock>=4.0.0
+
+# Optional dependencies for enhanced functionality
+colorama>=0.4.4  # For colored console output on Windows
+psutil>=5.8.0    # For system monitoring
