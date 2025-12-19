@@ -1,0 +1,58 @@
+{
+  "paper_sizes": [
+    {
+      "name": "A4",
+      "width": 210,
+      "height": 297,
+      "unit": "mm"
+    },
+    {
+      "name": "A3",
+      "width": 297,
+      "height": 420,
+      "unit": "mm"
+    },
+    {
+      "name": "A5",
+      "width": 148,
+      "height": 210,
+      "unit": "mm"
+    },
+    {
+      "name": "Letter",
+      "width": 215.9,
+      "height": 279.4,
+      "unit": "mm"
+    },
+    {
+      "name": "Legal",
+      "width": 215.9,
+      "height": 355.6,
+      "unit": "mm"
+    },
+    {
+      "name": "4x6 Photo",
+      "width": 101.6,
+      "height": 152.4,
+      "unit": "mm"
+    },
+    {
+      "name": "5x7 Photo",
+      "width": 127,
+      "height": 177.8,
+      "unit": "mm"
+    },
+    {
+      "name": "8x10 Photo",
+      "width": 203.2,
+      "height": 254,
+      "unit": "mm"
+    },
+    {
+      "name": "Custom",
+      "width": 0,
+      "height": 0,
+      "unit": "mm"
+    }
+  ]
+}

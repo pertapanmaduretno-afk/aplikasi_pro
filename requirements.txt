@@ -1,0 +1,19 @@
+# Virtual Printer Manager - Python Dependencies
+# Core GUI library (usually included with Python)
+# tkinter
+
+# Image processing for preview functionality
+Pillow>=8.0.0
+
+# Optional: For enhanced logging (Python standard library is sufficient)
+# logging (built-in)
+
+# Optional: For better file handling (Python standard library is sufficient)
+# pathlib (built-in)
+
+# Optional: For datetime operations (Python standard library is sufficient)
+# datetime (built-in)
+
+# Development dependencies (optional)
+# pytest>=6.0.0
+# pytest-cov>=2.0.0
