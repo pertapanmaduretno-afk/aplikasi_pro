@@ -1,0 +1,151 @@
+2025-12-19 06:58:42 | ERROR    | raw_print_sender | ERROR | Type: WINDOWS_API_UNAVAILABLE | Message: pywin32 not available, using mock implementations
+2025-12-19 06:58:42 | ERROR    | raw_print_sender | ERROR | Type: WINDOWS_API_UNAVAILABLE | Message: pywin32 not available, using mock implementations
+2025-12-19 06:58:42 | INFO     | raw_print_sender | TEST_RESULT | Test: send_with_retry | Printer: Mock Printer | Status: FAIL | Details: Job error (no retry): Invalid image file: /tmp/tmp81wm8c_g.png
+2025-12-19 06:58:42 | ERROR    | raw_print_sender | ERROR | Type: WINDOWS_API_UNAVAILABLE | Message: pywin32 not available, using mock implementations
+2025-12-19 06:58:42 | ERROR    | raw_print_sender | ERROR | Type: WINDOWS_API_UNAVAILABLE | Message: pywin32 not available, using mock implementations
+2025-12-19 06:58:42 | CRITICAL | raw_print_sender | CRITICAL_ERROR | Component: MOCK_MODE | Error: Using mock printer list | IMMEDIATE ACTION REQUIRED
+2025-12-19 06:58:42 | INFO     | raw_print_sender | PRINTER_DETECTED | Name: Mock Epson Printer | Type: epson | Manufacturer: Epson | Model: Unknown
+2025-12-19 06:58:42 | INFO     | raw_print_sender | PRINTER_DETECTED | Name: Mock Canon Printer | Type: canon | Manufacturer: Canon | Model: Unknown
+2025-12-19 06:58:42 | INFO     | raw_print_sender | PRINTER_DETECTED | Name: Mock HP Printer | Type: hp | Manufacturer: HP | Model: Unknown
+2025-12-19 06:58:42 | CRITICAL | raw_print_sender | CRITICAL_ERROR | Component: PRINTER_DETECTION | Error: Found 3 printers | IMMEDIATE ACTION REQUIRED
+2025-12-19 06:58:42 | CRITICAL | raw_print_sender | CRITICAL_ERROR | Component: EPSON_PRINTERS | Error: Found 1 Epson printers | IMMEDIATE ACTION REQUIRED
+2025-12-19 06:58:42 | CRITICAL | raw_print_sender | CRITICAL_ERROR | Component: MOCK_MODE | Error: Using mock printer list | IMMEDIATE ACTION REQUIRED
+2025-12-19 06:58:42 | INFO     | raw_print_sender | PRINTER_DETECTED | Name: Mock Epson Printer | Type: epson | Manufacturer: Epson | Model: Unknown
+2025-12-19 06:58:42 | INFO     | raw_print_sender | PRINTER_DETECTED | Name: Mock Canon Printer | Type: canon | Manufacturer: Canon | Model: Unknown
+2025-12-19 06:58:42 | INFO     | raw_print_sender | PRINTER_DETECTED | Name: Mock HP Printer | Type: hp | Manufacturer: HP | Model: Unknown
+2025-12-19 06:58:42 | CRITICAL | raw_print_sender | CRITICAL_ERROR | Component: PRINTER_DETECTION | Error: Found 3 printers | IMMEDIATE ACTION REQUIRED
+2025-12-19 06:58:42 | CRITICAL | raw_print_sender | CRITICAL_ERROR | Component: CANON_PRINTERS | Error: Found 1 Canon printers | IMMEDIATE ACTION REQUIRED
+2025-12-19 06:58:42 | INFO     | raw_print_sender | TEST_RESULT | Test: send_with_retry | Printer: Offline Printer | Status: FAIL | Details: Job error (no retry): Invalid image file: /tmp/tmp18y8vkn1.png
+2025-12-19 06:58:42 | ERROR    | raw_print_sender | ERROR | Type: IMAGE_LOAD_FAILED | Message: Failed to load image: 'NoneType' object has no attribute 'mode' | Exception: 'NoneType' object has no attribute 'mode' | Traceback: Traceback (most recent call last):
+  File "/home/engine/project/sender/epson_formatter.py", line 186, in _load_and_process_image
+    if image.mode != 'RGB':
+       ^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'mode'
+
+2025-12-19 06:58:42 | ERROR    | raw_print_sender | ERROR | Type: EPSON_FORMAT_FAILED | Message: Failed to format for Epson: 'NoneType' object has no attribute 'mode' | Exception: 'NoneType' object has no attribute 'mode' | Traceback: Traceback (most recent call last):
+  File "/home/engine/project/sender/epson_formatter.py", line 93, in format_for_epson
+    image = self._load_and_process_image(image_data)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/engine/project/sender/epson_formatter.py", line 186, in _load_and_process_image
+    if image.mode != 'RGB':
+       ^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'mode'
+
+2025-12-19 06:58:42 | CRITICAL | raw_print_sender | CRITICAL_ERROR | Component: MOCK_MODE | Error: Using mock printer list | IMMEDIATE ACTION REQUIRED
+2025-12-19 06:58:42 | INFO     | raw_print_sender | PRINTER_DETECTED | Name: Mock Epson Printer | Type: epson | Manufacturer: Epson | Model: Unknown
+2025-12-19 06:58:42 | INFO     | raw_print_sender | PRINTER_DETECTED | Name: Mock Canon Printer | Type: canon | Manufacturer: Canon | Model: Unknown
+2025-12-19 06:58:42 | INFO     | raw_print_sender | PRINTER_DETECTED | Name: Mock HP Printer | Type: hp | Manufacturer: HP | Model: Unknown
+2025-12-19 06:58:42 | CRITICAL | raw_print_sender | CRITICAL_ERROR | Component: PRINTER_DETECTION | Error: Found 3 printers | IMMEDIATE ACTION REQUIRED
+2025-12-19 06:58:42 | ERROR    | raw_print_sender | ERROR | Type: WINDOWS_API_UNAVAILABLE | Message: pywin32 not available, using mock implementations
+2025-12-19 06:58:42 | ERROR    | raw_print_sender | ERROR | Type: WINDOWS_API_UNAVAILABLE | Message: pywin32 not available, using mock implementations
+2025-12-19 06:58:42 | ERROR    | raw_print_sender | ERROR | Type: IMAGE_LOAD_FAILED | Message: Failed to load image: 'NoneType' object has no attribute 'mode' | Exception: 'NoneType' object has no attribute 'mode' | Traceback: Traceback (most recent call last):
+  File "/home/engine/project/sender/canon_formatter.py", line 273, in _load_and_process_image
+    if image.mode != 'RGB':
+       ^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'mode'
+
+2025-12-19 06:58:42 | ERROR    | raw_print_sender | ERROR | Type: CANON_FORMAT_FAILED | Message: Failed to format for Canon: 'NoneType' object has no attribute 'mode' | Exception: 'NoneType' object has no attribute 'mode' | Traceback: Traceback (most recent call last):
+  File "/home/engine/project/sender/canon_formatter.py", line 114, in format_for_canon
+    image = self._load_and_process_image(image_data)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/engine/project/sender/canon_formatter.py", line 273, in _load_and_process_image
+    if image.mode != 'RGB':
+       ^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'mode'
+
+2025-12-19 06:58:42 | ERROR    | raw_print_sender | ERROR | Type: WINDOWS_API_UNAVAILABLE | Message: pywin32 not available, using mock implementations
+2025-12-19 06:58:42 | ERROR    | raw_print_sender | ERROR | Type: WINDOWS_API_UNAVAILABLE | Message: pywin32 not available, using mock implementations
+2025-12-19 06:58:42 | ERROR    | raw_print_sender | ERROR | Type: WINDOWS_API_UNAVAILABLE | Message: pywin32 not available, using mock implementations
+2025-12-19 06:58:42 | ERROR    | raw_print_sender | ERROR | Type: WINDOWS_API_UNAVAILABLE | Message: pywin32 not available, using mock implementations
+2025-12-19 06:58:42 | ERROR    | raw_print_sender | ERROR | Type: IMAGE_LOAD_FAILED | Message: Failed to load image: 'NoneType' object has no attribute 'mode' | Exception: 'NoneType' object has no attribute 'mode' | Traceback: Traceback (most recent call last):
+  File "/home/engine/project/sender/epson_formatter.py", line 186, in _load_and_process_image
+    if image.mode != 'RGB':
+       ^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'mode'
+
+2025-12-19 06:58:42 | ERROR    | raw_print_sender | ERROR | Type: EPSON_FORMAT_FAILED | Message: Failed to format for Epson: 'NoneType' object has no attribute 'mode' | Exception: 'NoneType' object has no attribute 'mode' | Traceback: Traceback (most recent call last):
+  File "/home/engine/project/sender/epson_formatter.py", line 93, in format_for_epson
+    image = self._load_and_process_image(image_data)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/engine/project/sender/epson_formatter.py", line 186, in _load_and_process_image
+    if image.mode != 'RGB':
+       ^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'mode'
+
+2025-12-19 06:58:42 | ERROR    | raw_print_sender | ERROR | Type: WINDOWS_API_UNAVAILABLE | Message: pywin32 not available, using mock implementations
+2025-12-19 06:58:42 | ERROR    | raw_print_sender | ERROR | Type: WINDOWS_API_UNAVAILABLE | Message: pywin32 not available, using mock implementations
+2025-12-19 06:58:42 | ERROR    | raw_print_sender | ERROR | Type: WINDOWS_API_UNAVAILABLE | Message: pywin32 not available, using mock implementations
+2025-12-19 06:58:42 | ERROR    | raw_print_sender | ERROR | Type: WINDOWS_API_UNAVAILABLE | Message: pywin32 not available, using mock implementations
+2025-12-19 06:58:42 | ERROR    | raw_print_sender | ERROR | Type: WINDOWS_API_UNAVAILABLE | Message: pywin32 not available, using mock implementations
+2025-12-19 06:58:42 | ERROR    | raw_print_sender | ERROR | Type: WINDOWS_API_UNAVAILABLE | Message: pywin32 not available, using mock implementations
+2025-12-19 06:58:42 | ERROR    | raw_print_sender | ERROR | Type: WINDOWS_API_UNAVAILABLE | Message: pywin32 not available, using mock implementations
+2025-12-19 06:58:42 | ERROR    | raw_print_sender | ERROR | Type: WINDOWS_API_UNAVAILABLE | Message: pywin32 not available, using mock implementations
+2025-12-19 06:58:42 | INFO     | raw_print_sender | JOB_SENT | Printer: Test Printer | Job ID: 12345 | Image: /tmp/tmp7lop3c6l.png | Status: SENT
+2025-12-19 06:58:42 | ERROR    | raw_print_sender | ERROR | Type: TEST_ERROR | Message: Test error message
+2025-12-19 06:58:42 | WARNING  | raw_print_sender | RETRY_ATTEMPT | Printer: Test Printer | Attempt: 1 | Error: Test error | Backoff: 1.00s
+2025-12-19 06:58:42 | ERROR    | raw_print_sender | ERROR | Type: WINDOWS_API_UNAVAILABLE | Message: pywin32 not available, using mock implementations
+2025-12-19 06:58:42 | ERROR    | raw_print_sender | ERROR | Type: WINDOWS_API_UNAVAILABLE | Message: pywin32 not available, using mock implementations
+2025-12-19 06:58:42 | ERROR    | raw_print_sender | ERROR | Type: WINDOWS_API_UNAVAILABLE | Message: pywin32 not available, using mock implementations
+2025-12-19 06:58:42 | CRITICAL | raw_print_sender | CRITICAL_ERROR | Component: MOCK_MODE | Error: Using mock printer list | IMMEDIATE ACTION REQUIRED
+2025-12-19 06:58:42 | INFO     | raw_print_sender | PRINTER_DETECTED | Name: Mock Epson Printer | Type: epson | Manufacturer: Epson | Model: Unknown
+2025-12-19 06:58:42 | INFO     | raw_print_sender | PRINTER_DETECTED | Name: Mock Canon Printer | Type: canon | Manufacturer: Canon | Model: Unknown
+2025-12-19 06:58:42 | INFO     | raw_print_sender | PRINTER_DETECTED | Name: Mock HP Printer | Type: hp | Manufacturer: HP | Model: Unknown
+2025-12-19 06:58:42 | CRITICAL | raw_print_sender | CRITICAL_ERROR | Component: PRINTER_DETECTION | Error: Found 3 printers | IMMEDIATE ACTION REQUIRED
+2025-12-19 06:58:42 | INFO     | raw_print_sender | PRINTER_DETECTED | Name: Test Printer | Type: unknown | Manufacturer: Unknown | Model: Unknown
+2025-12-19 06:58:42 | INFO     | raw_print_sender | PRINTER_DETECTED | Name: Test Printer | Type: unknown | Manufacturer: Unknown | Model: Unknown
+2025-12-19 06:58:42 | ERROR    | raw_print_sender | ERROR | Type: WINDOWS_API_UNAVAILABLE | Message: pywin32 not available, using mock implementations
+2025-12-19 06:58:42 | ERROR    | raw_print_sender | ERROR | Type: WINDOWS_API_UNAVAILABLE | Message: pywin32 not available, using mock implementations
+2025-12-19 06:58:42 | ERROR    | raw_print_sender | ERROR | Type: WINDOWS_API_UNAVAILABLE | Message: pywin32 not available, using mock implementations
+2025-12-19 06:58:42 | ERROR    | raw_print_sender | ERROR | Type: WINDOWS_API_UNAVAILABLE | Message: pywin32 not available, using mock implementations
+2025-12-19 06:58:42 | ERROR    | raw_print_sender | ERROR | Type: WINDOWS_API_UNAVAILABLE | Message: pywin32 not available, using mock implementations
+2025-12-19 06:58:42 | ERROR    | raw_print_sender | ERROR | Type: WINDOWS_API_UNAVAILABLE | Message: pywin32 not available, using mock implementations
+2025-12-19 06:58:42 | ERROR    | raw_print_sender | ERROR | Type: WINDOWS_API_UNAVAILABLE | Message: pywin32 not available, using mock implementations
+2025-12-19 06:58:42 | ERROR    | raw_print_sender | ERROR | Type: WINDOWS_API_UNAVAILABLE | Message: pywin32 not available, using mock implementations
+2025-12-19 06:58:42 | ERROR    | raw_print_sender | ERROR | Type: WINDOWS_API_UNAVAILABLE | Message: pywin32 not available, using mock implementations
+2025-12-19 06:58:42 | ERROR    | raw_print_sender | ERROR | Type: WINDOWS_API_UNAVAILABLE | Message: pywin32 not available, using mock implementations
+2025-12-19 06:58:42 | ERROR    | raw_print_sender | ERROR | Type: WINDOWS_API_UNAVAILABLE | Message: pywin32 not available, using mock implementations
+2025-12-19 06:58:42 | INFO     | raw_print_sender | TEST_RESULT | Test: send_with_retry | Printer: NonExistent Printer | Status: FAIL | Details: Job error (no retry): Invalid image file: /tmp/tmprd6ukigg.png
+2025-12-19 06:58:42 | ERROR    | raw_print_sender | ERROR | Type: WINDOWS_API_UNAVAILABLE | Message: pywin32 not available, using mock implementations
+2025-12-19 06:58:42 | ERROR    | raw_print_sender | ERROR | Type: WINDOWS_API_UNAVAILABLE | Message: pywin32 not available, using mock implementations
+2025-12-19 06:58:42 | ERROR    | raw_print_sender | ERROR | Type: WINDOWS_API_UNAVAILABLE | Message: pywin32 not available, using mock implementations
+2025-12-19 06:58:42 | ERROR    | raw_print_sender | ERROR | Type: WINDOWS_API_UNAVAILABLE | Message: pywin32 not available, using mock implementations
+2025-12-19 06:58:42 | ERROR    | raw_print_sender | ERROR | Type: WINDOWS_API_UNAVAILABLE | Message: pywin32 not available, using mock implementations
+2025-12-19 06:58:42 | ERROR    | raw_print_sender | ERROR | Type: WINDOWS_API_UNAVAILABLE | Message: pywin32 not available, using mock implementations
+2025-12-19 06:58:42 | ERROR    | raw_print_sender | ERROR | Type: WINDOWS_API_UNAVAILABLE | Message: pywin32 not available, using mock implementations
+2025-12-19 06:58:42 | INFO     | raw_print_sender | PRINTER_DETECTED | Name: Test Printer | Type: unknown | Manufacturer: Unknown | Model: Unknown
+2025-12-19 06:58:42 | ERROR    | raw_print_sender | ERROR | Type: WINDOWS_API_UNAVAILABLE | Message: pywin32 not available, using mock implementations
+2025-12-19 06:58:42 | ERROR    | raw_print_sender | ERROR | Type: WINDOWS_API_UNAVAILABLE | Message: pywin32 not available, using mock implementations
+2025-12-19 06:58:42 | CRITICAL | raw_print_sender | CRITICAL_ERROR | Component: MOCK_MODE | Error: Using mock printer list | IMMEDIATE ACTION REQUIRED
+2025-12-19 06:58:42 | INFO     | raw_print_sender | PRINTER_DETECTED | Name: Mock Epson Printer | Type: epson | Manufacturer: Epson | Model: Unknown
+2025-12-19 06:58:42 | INFO     | raw_print_sender | PRINTER_DETECTED | Name: Mock Canon Printer | Type: canon | Manufacturer: Canon | Model: Unknown
+2025-12-19 06:58:42 | INFO     | raw_print_sender | PRINTER_DETECTED | Name: Mock HP Printer | Type: hp | Manufacturer: HP | Model: Unknown
+2025-12-19 06:58:42 | CRITICAL | raw_print_sender | CRITICAL_ERROR | Component: PRINTER_DETECTION | Error: Found 3 printers | IMMEDIATE ACTION REQUIRED
+2025-12-19 06:58:42 | CRITICAL | raw_print_sender | CRITICAL_ERROR | Component: EPSON_PRINTERS | Error: Found 1 Epson printers | IMMEDIATE ACTION REQUIRED
+2025-12-19 06:58:42 | ERROR    | raw_print_sender | ERROR | Type: WINDOWS_API_UNAVAILABLE | Message: pywin32 not available, using mock implementations
+2025-12-19 06:58:42 | ERROR    | raw_print_sender | ERROR | Type: WINDOWS_API_UNAVAILABLE | Message: pywin32 not available, using mock implementations
+2025-12-19 06:58:42 | CRITICAL | raw_print_sender | CRITICAL_ERROR | Component: MOCK_MODE | Error: Using mock printer list | IMMEDIATE ACTION REQUIRED
+2025-12-19 06:58:42 | INFO     | raw_print_sender | PRINTER_DETECTED | Name: Mock Epson Printer | Type: epson | Manufacturer: Epson | Model: Unknown
+2025-12-19 06:58:42 | INFO     | raw_print_sender | PRINTER_DETECTED | Name: Mock Canon Printer | Type: canon | Manufacturer: Canon | Model: Unknown
+2025-12-19 06:58:42 | INFO     | raw_print_sender | PRINTER_DETECTED | Name: Mock HP Printer | Type: hp | Manufacturer: HP | Model: Unknown
+2025-12-19 06:58:42 | CRITICAL | raw_print_sender | CRITICAL_ERROR | Component: PRINTER_DETECTION | Error: Found 3 printers | IMMEDIATE ACTION REQUIRED
+2025-12-19 06:58:42 | CRITICAL | raw_print_sender | CRITICAL_ERROR | Component: CANON_PRINTERS | Error: Found 1 Canon printers | IMMEDIATE ACTION REQUIRED
+2025-12-19 06:58:42 | ERROR    | raw_print_sender | ERROR | Type: WINDOWS_API_UNAVAILABLE | Message: pywin32 not available, using mock implementations
+2025-12-19 06:58:42 | ERROR    | raw_print_sender | ERROR | Type: WINDOWS_API_UNAVAILABLE | Message: pywin32 not available, using mock implementations
+2025-12-19 06:58:42 | INFO     | raw_print_sender | TEST_RESULT | Test: send_with_retry | Printer: Offline Printer | Status: FAIL | Details: Job error (no retry): Invalid image file: nonexistent.png
+2025-12-19 06:58:42 | INFO     | raw_print_sender | JOB_SENT | Printer: Test Printer | Job ID: 12345 | Image: test.png | Status: SENT
+2025-12-19 06:58:42 | ERROR    | raw_print_sender | ERROR | Type: WINDOWS_API_UNAVAILABLE | Message: pywin32 not available, using mock implementations
+2025-12-19 06:58:42 | ERROR    | raw_print_sender | ERROR | Type: WINDOWS_API_UNAVAILABLE | Message: pywin32 not available, using mock implementations
+2025-12-19 06:58:42 | ERROR    | raw_print_sender | ERROR | Type: WINDOWS_API_UNAVAILABLE | Message: pywin32 not available, using mock implementations
+2025-12-19 06:58:42 | CRITICAL | raw_print_sender | CRITICAL_ERROR | Component: MOCK_MODE | Error: Using mock printer list | IMMEDIATE ACTION REQUIRED
+2025-12-19 06:58:42 | INFO     | raw_print_sender | PRINTER_DETECTED | Name: Mock Epson Printer | Type: epson | Manufacturer: Epson | Model: Unknown
+2025-12-19 06:58:42 | INFO     | raw_print_sender | PRINTER_DETECTED | Name: Mock Canon Printer | Type: canon | Manufacturer: Canon | Model: Unknown
+2025-12-19 06:58:42 | INFO     | raw_print_sender | PRINTER_DETECTED | Name: Mock HP Printer | Type: hp | Manufacturer: HP | Model: Unknown
+2025-12-19 06:58:42 | CRITICAL | raw_print_sender | CRITICAL_ERROR | Component: PRINTER_DETECTION | Error: Found 3 printers | IMMEDIATE ACTION REQUIRED
+2025-12-19 06:58:42 | ERROR    | raw_print_sender | ERROR | Type: WINDOWS_API_UNAVAILABLE | Message: pywin32 not available, using mock implementations
+2025-12-19 06:58:42 | CRITICAL | raw_print_sender | CRITICAL_ERROR | Component: MOCK_MODE | Error: Using mock printer list | IMMEDIATE ACTION REQUIRED
+2025-12-19 06:58:42 | INFO     | raw_print_sender | PRINTER_DETECTED | Name: Mock Epson Printer | Type: epson | Manufacturer: Epson | Model: Unknown
+2025-12-19 06:58:42 | INFO     | raw_print_sender | PRINTER_DETECTED | Name: Mock Canon Printer | Type: canon | Manufacturer: Canon | Model: Unknown
+2025-12-19 06:58:42 | INFO     | raw_print_sender | PRINTER_DETECTED | Name: Mock HP Printer | Type: hp | Manufacturer: HP | Model: Unknown
+2025-12-19 06:58:42 | CRITICAL | raw_print_sender | CRITICAL_ERROR | Component: PRINTER_DETECTION | Error: Found 3 printers | IMMEDIATE ACTION REQUIRED
+2025-12-19 06:58:42 | ERROR    | raw_print_sender | ERROR | Type: WINDOWS_API_UNAVAILABLE | Message: pywin32 not available, using mock implementations
+2025-12-19 06:58:42 | ERROR    | raw_print_sender | ERROR | Type: WINDOWS_API_UNAVAILABLE | Message: pywin32 not available, using mock implementations
